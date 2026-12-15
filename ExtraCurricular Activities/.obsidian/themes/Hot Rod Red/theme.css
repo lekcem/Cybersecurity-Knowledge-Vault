@@ -1,0 +1,347 @@
+body {
+	--radius-s: 0px;
+	--radius-m: 0px;
+	--radius-l: 0px;
+	--input-radius: 0px;
+	--tab-radius-active: 0px;
+	--checkbox-radius: 0px;
+	--toggle-radius: 0px;
+	--toggle-thumb-radius: 0px;
+	--slider-thumb-radius: 0px;
+}
+
+.workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
+	display: none;
+}
+
+svg * {
+	stroke-linecap: square;
+	stroke-linejoin: miter;
+	rx: 0;
+	ry: 0;
+}
+
+.menu {
+	padding: var(--size-2-1);
+}
+
+.menu-item {
+	padding: var(--size-4-1) var(--size-4-2);
+}
+
+.menu-separator {
+	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
+}
+
+/* HOT ROD RED THEME - Gotham Black Edition */
+/* A high-contrast theme with deep blacks and aggressive red accents */
+
+/* ===== GLOBAL BASE ===== */
+body {
+  /* Font Configuration */
+  --font-default: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  
+  /* Hot Rod Red Accent Variables */
+  --hot-rod-red: #FF2A2A;
+  --hot-rod-red-bright: #FF4444;
+  --hot-rod-red-dark: #CC0000;
+  --hot-rod-red-glow: rgba(255, 42, 42, 0.3);
+  --hot-rod-red-deep: #8B0000;
+  --hot-rod-red-subtle: #3a1515;
+  
+  /* Gotham Black Base */
+  --gotham-black: #000000;
+  --gotham-black-light: #111111;
+  --gotham-black-lighter: #1A1A1A;
+  --gotham-black-dark: #050505;
+  
+  /* Ribbon Background */
+  --ribbon-background: var(--gotham-black-light);
+  --ribbon-background-collapsed: var(--gotham-black);
+  
+  /* Sidebar Colors */
+  --sidebar-tab-text-color-active: var(--hot-rod-red-bright);
+  --sidebar-tab-text-color: #666666;
+  
+  /* Border Colors */
+  --border-color: var(--hot-rod-red-dark);
+  --border-color-subtle: #2a0a0a;
+}
+
+/* ===== DARK MODE - GOTHAM BLACK ===== */
+.theme-dark {
+  /* Primary Backgrounds - Gotham Black */
+  --background-primary: var(--gotham-black);
+  --background-primary-alt: var(--gotham-black-light);
+  --background-secondary: var(--gotham-black-lighter);
+  --background-secondary-alt: var(--gotham-black-dark);
+  
+  /* Modifier Backgrounds */
+  --background-modifier-border: var(--hot-rod-red-dark);
+  --background-modifier-border-hover: var(--hot-rod-red);
+  --background-modifier-form-field: var(--gotham-black-dark);
+  --background-modifier-success: #1a3a1a;
+  --background-modifier-error: var(--hot-rod-red-deep);
+  --background-modifier-error-hover: #ff0000;
+  
+  /* Text Colors */
+  --text-normal: #E0E0E0;
+  --text-muted: #888888;
+  --text-faint: #555555;
+  --text-accent: var(--hot-rod-red);
+  --text-accent-hover: var(--hot-rod-red-bright);
+  --text-error: #FF4444;
+  --text-success: #44FF44;
+  --text-selection: var(--hot-rod-red-glow);
+  
+  /* Interactive Elements */
+  --interactive-normal: var(--gotham-black-lighter);
+  --interactive-hover: var(--hot-rod-red-subtle);
+  --interactive-accent: var(--hot-rod-red);
+  --interactive-accent-hover: var(--hot-rod-red-bright);
+  
+  /* Scrollbar */
+  --scrollbar-bg: var(--gotham-black);
+  --scrollbar-thumb: var(--hot-rod-red-dark);
+  --scrollbar-thumb-hover: var(--hot-rod-red);
+}
+
+/* ===== LIGHT MODE (Optional but included) ===== */
+.theme-light {
+  /* Gotham-inspired light grays */
+  --background-primary: #ECECEC;
+  --background-primary-alt: #E0E0E0;
+  --background-secondary: #F5F5F5;
+  --background-secondary-alt: #E8E8E8;
+  
+  --text-normal: #1A1A1A;
+  --text-muted: #555555;
+  --text-accent: #CC0000;
+  --text-accent-hover: #FF0000;
+  
+  --interactive-accent: #CC0000;
+  --interactive-accent-hover: #FF0000;
+}
+
+/* ===== FOLDER COLORS - DIFFERENT SHADES OF RED ===== */
+/* Navigation folders - depth-based red shades */
+.nav-folder-title {
+  color: #FF4444;
+  transition: all 0.2s ease;
+}
+
+.nav-folder-title:hover {
+  color: #FF6666;
+  background-color: rgba(255, 42, 42, 0.1);
+}
+
+/* Root level folders - brightest red */
+.nav-folder:not(.nav-folder-root) .nav-folder-title {
+  color: #FF3333;
+}
+
+/* Nested folders - darker red */
+.nav-folder .nav-folder .nav-folder-title {
+  color: #CC2222;
+}
+
+/* Deep nested folders - deepest red */
+.nav-folder .nav-folder .nav-folder .nav-folder-title {
+  color: #991111;
+}
+
+/* Folder open state */
+.nav-folder.is-collapsed .nav-folder-title {
+  color: #FF5555;
+}
+
+/* Folder arrow indicators */
+.nav-folder-collapse-indicator {
+  color: var(--hot-rod-red);
+}
+
+.nav-folder-collapse-indicator:hover {
+  color: var(--hot-rod-red-bright);
+}
+
+/* ===== INPUT FIELDS - HOT ROD RED BORDERS ===== */
+:root {
+  --input-focus-border-color: #FF2A2A;
+  --input-focus-outline: 2px solid rgba(255, 42, 42, 0.4);
+  --input-unfocused-border-color: #331111;
+  --input-disabled-border-color: #1a0a0a;
+  --input-hover-border-color: #FF4444;
+}
+
+/* All input fields get red glow on focus */
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--hot-rod-red) !important;
+  box-shadow: 0 0 8px var(--hot-rod-red-glow);
+}
+
+/* ===== ADDITIONAL HOT ROD STYLING ===== */
+
+/* Active tab indicator - red underline */
+.workspace-tab-header.is-active {
+  border-bottom: 2px solid var(--hot-rod-red);
+}
+
+.workspace-tab-header.is-active .workspace-tab-header-inner {
+  color: var(--hot-rod-red-bright);
+}
+
+/* Tab hover effects */
+.workspace-tab-header:hover {
+  background-color: var(--hot-rod-red-subtle);
+}
+
+/* Graph view nodes */
+.graph-view.color-fill {
+  color: var(--hot-rod-red);
+}
+
+.graph-view.color-line {
+  color: #331111;
+}
+
+/* Checkboxes */
+input[type="checkbox"] {
+  background-color: var(--gotham-black-light);
+  border: 1px solid var(--hot-rod-red-dark);
+  border-radius: 3px;
+}
+
+input[type="checkbox"]:checked {
+  background-color: var(--hot-rod-red);
+  border-color: var(--hot-rod-red-bright);
+}
+
+/* Buttons */
+button,
+.modal button {
+  background-color: var(--gotham-black-lighter);
+  border: 1px solid var(--hot-rod-red-dark);
+  color: var(--text-normal);
+}
+
+button:hover,
+.modal button:hover {
+  background-color: var(--hot-rod-red-subtle);
+  border-color: var(--hot-rod-red);
+  color: var(--hot-rod-red-bright);
+}
+
+/* Status bar */
+.status-bar {
+  border-top: 1px solid var(--hot-rod-red-dark);
+  background-color: var(--gotham-black-dark);
+  color: var(--text-muted);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gotham-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--hot-rod-red-dark);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--hot-rod-red);
+}
+
+/* Search results highlight */
+.search-result-file-match {
+  background-color: var(--hot-rod-red-subtle);
+  border-left: 3px solid var(--hot-rod-red);
+}
+
+/* Code blocks */
+.markdown-source-view .cm-line {
+  border-left: 1px solid transparent;
+}
+
+.markdown-source-view .cm-line.cm-active {
+  border-left-color: var(--hot-rod-red);
+}
+
+/* Blockquotes */
+.markdown-preview-view blockquote {
+  border-left-color: var(--hot-rod-red);
+  background-color: rgba(255, 42, 42, 0.05);
+}
+
+/* Links */
+.cm-hmd-internal-link,
+.internal-link {
+  color: var(--hot-rod-red);
+  text-decoration: none;
+}
+
+.cm-hmd-internal-link:hover,
+.internal-link:hover {
+  color: var(--hot-rod-red-bright);
+  text-decoration: underline;
+}
+
+/* Selection color */
+::selection {
+  background-color: var(--hot-rod-red-glow);
+  color: #FFFFFF;
+}
+
+/* Ribbon icons */
+.workspace-ribbon.mod-left .workspace-ribbon-inner {
+  background-color: var(--gotham-black);
+}
+
+.workspace-ribbon.mod-left .workspace-ribbon-inner:hover {
+  background-color: var(--hot-rod-red-subtle);
+}
+
+/* Sidebar headers */
+.side-dock-ribbon-tab:hover {
+  color: var(--hot-rod-red);
+}
+
+/* Modal windows */
+.modal {
+  background-color: var(--gotham-black-lighter);
+  border: 1px solid var(--hot-rod-red-dark);
+}
+
+.modal-title {
+  color: var(--hot-rod-red);
+}
+
+/* Suggestion dropdowns */
+.suggestion-item.is-selected {
+  background-color: var(--hot-rod-red-subtle);
+}
+
+/* Tooltips */
+.tooltip {
+  background-color: var(--gotham-black);
+  border: 1px solid var(--hot-rod-red-dark);
+  color: var(--text-normal);
+}
+
+/* Progress bars */
+progress {
+  accent-color: var(--hot-rod-red);
+}
+
+/* Mermaid diagrams */
+.mermaid .label {
+  color: var(--text-normal);
+}

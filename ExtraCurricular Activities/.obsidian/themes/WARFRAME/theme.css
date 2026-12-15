@@ -1,0 +1,877 @@
+body {
+	--radius-s: 0px;
+	--radius-m: 0px;
+	--radius-l: 0px;
+	--input-radius: 0px;
+	--tab-radius-active: 0px;
+	--checkbox-radius: 0px;
+	--toggle-radius: 0px;
+	--toggle-thumb-radius: 0px;
+	--slider-thumb-radius: 0px;
+}
+
+.workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
+	display: none;
+}
+
+svg * {
+	stroke-linecap: square;
+	stroke-linejoin: miter;
+	rx: 0;
+	ry: 0;
+}
+
+.menu {
+	padding: var(--size-2-1);
+}
+
+.menu-item {
+	padding: var(--size-4-1) var(--size-4-2);
+}
+
+.menu-separator {
+	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
+}
+
+
+/* WARFRAME - Origin System Theme */
+/* Pure Warframe aesthetic • No fusion • Tenno, Orokin, Grineer, Corpus, Sentient, Infested */
+/* For: Warframe players who want the authentic Origin System experience */
+
+body {
+  /* ===== WARFRAME CORE PALETTE ===== */
+  
+  /* Tenno (Player Faction) */
+  --tenno-blue: #3399FF;
+  --tenno-cyan: #00CCFF;
+  --tenno-deep: #0044AA;
+  --tenno-white: #E8F0FF;
+  
+  /* Orokin (Ancient / Prime) */
+  --orokin-gold: #FFD700;
+  --orokin-bright: #FFE44D;
+  --orokin-white: #F5F5F0;
+  --orokin-gray: #CCCCCC;
+  --orokin-dark: #4A4A55;
+  
+  /* Grineer (Cloned Military) */
+  --grineer-brown: #8B7355;
+  --grineer-rust: #AA5533;
+  --grineer-dark: #4A3A2A;
+  --grineer-green: #557755;
+  --grineer-metal: #6A6A6A;
+  
+  /* Corpus (Corporation / Tech) */
+  --corpus-blue: #00AAFF;
+  --corpus-teal: #00CCAA;
+  --corpus-white: #FFFFFF;
+  --corpus-dark: #1A2A3A;
+  --corpus-gray: #8899AA;
+  
+  /* Sentient (Adaptive Enemy) */
+  --sentient-red: #FF3366;
+  --sentient-dark: #661133;
+  --sentient-black: #1A0A0A;
+  --sentient-gold: #CC9944;
+  --sentient-white: #DDDDEE;
+  
+  /* Infested (Bio-plague) */
+  --infested-pink: #FF66CC;
+  --infested-green: #66FF99;
+  --infested-purple: #AA44FF;
+  --infested-dark: #331A22;
+  
+  /* ===== VOID - Background Base ===== */
+  --void-black: #050508;
+  --void-deep: #0A0A10;
+  --void-surface: #111118;
+  --void-elevated: #181820;
+  --void-border: #22222A;
+  
+  /* ===== UI BACKGROUNDS ===== */
+  --background-primary: var(--void-black);
+  --background-primary-alt: var(--void-deep);
+  --background-secondary: var(--void-surface);
+  --background-secondary-alt: var(--void-elevated);
+  --background-tertiary: #1A1A22;
+  --background-modifier-border: var(--void-border);
+  --background-modifier-border-hover: var(--tenno-blue);
+  --background-modifier-form-field: var(--void-deep);
+  
+  /* ===== TEXT COLORS ===== */
+  --text-normal: #D4D4E0;
+  --text-muted: #8A8A9A;
+  --text-faint: #5A5A6A;
+  --text-accent: var(--tenno-blue);
+  --text-accent-hover: var(--tenno-cyan);
+  --text-error: var(--sentient-red);
+  --text-warning: var(--grineer-rust);
+  --text-success: var(--infested-green);
+  --text-on-accent: var(--void-black);
+  
+  /* ===== INTERACTIVE ===== */
+  --interactive-normal: var(--void-surface);
+  --interactive-hover: var(--void-elevated);
+  --interactive-accent: var(--tenno-blue);
+  --interactive-accent-hover: var(--tenno-cyan);
+  
+  /* ===== WARFRAME EFFECTS ===== */
+  --tenno-glow: 0 0 12px rgba(51, 153, 255, 0.15);
+  --orokin-glow: 0 0 10px rgba(255, 215, 0, 0.12);
+  --sentient-glow: 0 0 8px rgba(255, 51, 102, 0.1);
+  --infested-glow: 0 0 8px rgba(102, 255, 153, 0.08);
+  --corpus-glow: 0 0 8px rgba(0, 170, 255, 0.1);
+  
+  /* ===== TYPOGRAPHY ===== */
+  --font-sans: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+  --font-display: 'Rajdhani', 'Inter', sans-serif;
+  
+  /* ===== SPACING ===== */
+  --ribbon-background: #030305;
+}
+
+/* ===== VOID ENERGY PULSE (Subtle Background) ===== */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 30%, rgba(51, 153, 255, 0.02), transparent 70%);
+  z-index: -1;
+  animation: voidPulse 8s ease-in-out infinite;
+}
+
+@keyframes voidPulse {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+
+/* ===== SECONDARY VOID EFFECT ===== */
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 70% 80%, rgba(255, 215, 0, 0.01), transparent 60%);
+  z-index: -1;
+}
+
+/* ===== FOLDER DROPDOWNS - WARFRAME FACTION SYSTEM ===== */
+.nav-folder {
+  margin: 1px 0;
+}
+
+.nav-folder-title {
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  padding: 6px 10px;
+  margin: 0 4px;
+  border-radius: 3px;
+  transition: all 0.1s ease;
+}
+
+.nav-folder-title:hover {
+  color: var(--tenno-cyan);
+  background: rgba(51, 153, 255, 0.08);
+}
+
+/* Tenno (Primary) - Blue */
+.nav-folder > .nav-folder-title { 
+  color: var(--tenno-cyan);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+/* Orokin (Prime/Vaulted) - Gold */
+.nav-folder .nav-folder > .nav-folder-title { 
+  color: var(--orokin-gold);
+}
+
+/* Corpus (Tech) - Teal */
+.nav-folder .nav-folder .nav-folder > .nav-folder-title { 
+  color: var(--corpus-teal);
+  font-size: 12px;
+}
+
+/* Grineer (Military) - Rust */
+.nav-folder .nav-folder .nav-folder .nav-folder > .nav-folder-title { 
+  color: var(--grineer-rust);
+  font-size: 11px;
+}
+
+/* Sentient (Adaptive) - Red */
+.nav-folder .nav-folder .nav-folder .nav-folder .nav-folder > .nav-folder-title { 
+  color: var(--sentient-red);
+  font-size: 11px;
+}
+
+/* Infested (Bio) - Pink/Green */
+.nav-folder .nav-folder .nav-folder .nav-folder .nav-folder .nav-folder > .nav-folder-title { 
+  color: var(--infested-pink);
+  font-size: 10px;
+}
+
+/* Folder collapse icons */
+.nav-folder-collapse-indicator {
+  color: var(--text-faint);
+  transition: all 0.1s ease;
+}
+
+.nav-folder-collapse-indicator:hover {
+  color: var(--tenno-blue);
+}
+
+/* ===== FILE ITEMS - MOD / RELIC STYLE ===== */
+.nav-file-title {
+  padding: 5px 10px;
+  margin: 1px 4px;
+  border-radius: 3px;
+  font-size: 12px;
+  color: var(--text-muted);
+  transition: all 0.1s ease;
+  position: relative;
+}
+
+.nav-file-title:hover {
+  background: rgba(51, 153, 255, 0.06);
+  color: var(--text-normal);
+}
+
+.nav-file-title.is-active {
+  background: rgba(51, 153, 255, 0.1);
+  color: var(--tenno-cyan);
+  border-left: 2px solid var(--tenno-blue);
+}
+
+/* Rarity glow based on active file (like mods) */
+.nav-file-title.is-active::before {
+  content: "";
+  position: absolute;
+  left: -2px;
+  top: 0;
+  height: 100%;
+  width: 2px;
+  background: var(--tenno-blue);
+  box-shadow: var(--tenno-glow);
+}
+
+/* ===== WORKSPACE - LISET / ORBITER ===== */
+.workspace {
+  background: var(--void-black);
+}
+
+/* ===== TABS - ARSENAL / NAVIGATION STYLE ===== */
+.workspace-tab-header {
+  border-radius: 4px 4px 0 0;
+  margin: 0;
+  transition: all 0.1s ease;
+}
+
+.workspace-tab-header-inner {
+  padding: 8px 14px;
+}
+
+.workspace-tab-header.is-active {
+  background: var(--void-surface);
+  border-bottom: 2px solid var(--tenno-blue);
+}
+
+.workspace-tab-header.is-active .workspace-tab-header-inner {
+  color: var(--tenno-cyan);
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.workspace-tab-header:hover:not(.is-active) {
+  background: rgba(51, 153, 255, 0.04);
+}
+
+/* ===== RIBBON - GEAR WHEEL / ABILITY MENU ===== */
+.workspace-ribbon.mod-left {
+  background: #030305;
+  border-right: 1px solid var(--void-border);
+}
+
+.workspace-ribbon.mod-left .workspace-ribbon-inner {
+  background: transparent;
+}
+
+.side-dock-ribbon-tab {
+  color: var(--text-faint);
+  border-radius: 4px;
+  margin: 4px;
+  padding: 6px;
+  transition: all 0.1s ease;
+}
+
+.side-dock-ribbon-tab:hover {
+  color: var(--tenno-blue);
+  background: rgba(51, 153, 255, 0.1);
+}
+
+.side-dock-ribbon-tab.is-active {
+  color: var(--orokin-gold);
+  background: rgba(255, 215, 0, 0.1);
+}
+
+/* ===== EDITOR - CODEX / LORE TERMINAL ===== */
+.markdown-source-view,
+.markdown-preview-view {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Active line - Ability target highlight */
+.cm-active {
+  background: rgba(51, 153, 255, 0.03);
+  border-left: 1px solid var(--tenno-blue);
+}
+
+/* Cursor - Tenno energy blade */
+.cm-cursor {
+  border-left: 2px solid var(--tenno-cyan);
+  box-shadow: var(--tenno-glow);
+}
+
+/* Line numbers - Mission clock */
+.cm-gutterElement {
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-align: right;
+  padding-right: 12px;
+}
+
+.cm-gutterElement.cm-activeLineGutter {
+  color: var(--tenno-blue);
+  background: transparent;
+}
+
+/* Selection - Void energy */
+::selection {
+  background: rgba(51, 153, 255, 0.2);
+}
+
+/* ===== CODE BLOCKS - RELIC / DATA CONSOLE ===== */
+.markdown-source-view .cm-line,
+.markdown-preview-view pre {
+  background: #0A0A0F;
+  border-left: 2px solid var(--tenno-blue);
+  border-radius: 0 6px 6px 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.markdown-preview-view pre {
+  padding: 14px 16px;
+}
+
+/* Syntax - Warframe faction colors */
+.cm-keyword { color: var(--tenno-cyan); font-weight: 500; }
+.cm-string { color: var(--corpus-teal); }
+.cm-function { color: var(--orokin-gold); }
+.cm-number { color: var(--sentient-red); }
+.cm-comment { color: var(--text-faint); font-style: italic; }
+.cm-operator { color: var(--infested-pink); }
+.cm-variable { color: var(--text-muted); }
+.cm-def { color: var(--tenno-blue); }
+
+/* Inline code - Data fragment */
+code {
+  background: #0A0A0F;
+  color: var(--tenno-cyan);
+  border-radius: 3px;
+  padding: 2px 6px;
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  border: 0.5px solid rgba(51, 153, 255, 0.2);
+}
+
+/* ===== LINKS - NAVIGATION BEACON ===== */
+.cm-hmd-internal-link,
+.internal-link {
+  color: var(--tenno-blue);
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(51, 153, 255, 0.4);
+  transition: all 0.1s ease;
+}
+
+.cm-hmd-internal-link:hover,
+.internal-link:hover {
+  color: var(--orokin-gold);
+  border-bottom-color: var(--orokin-gold);
+}
+
+/* ===== BLOCKQUOTES - LORE FRAGMENT / CEPHALON ===== */
+.markdown-preview-view blockquote {
+  border-left: 3px solid var(--orokin-gold);
+  background: linear-gradient(90deg, rgba(255, 215, 0, 0.05), transparent);
+  padding: 10px 20px;
+  margin: 16px 0;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* ===== CALLOUTS - MISSION BRIEFING / ORDIS ===== */
+.callout {
+  border-radius: 6px;
+  background: var(--void-surface);
+  border-left: 3px solid var(--tenno-blue);
+  padding: 12px;
+  margin: 16px 0;
+}
+
+.callout-title {
+  font-weight: 600;
+  font-family: var(--font-display);
+  color: var(--tenno-cyan);
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+/* Faction callouts */
+.callout[data-callout="tenno"] { border-left-color: var(--tenno-cyan); }
+.callout[data-callout="orokin"] { border-left-color: var(--orokin-gold); }
+.callout[data-callout="grineer"] { border-left-color: var(--grineer-rust); }
+.callout[data-callout="corpus"] { border-left-color: var(--corpus-teal); }
+.callout[data-callout="sentient"] { border-left-color: var(--sentient-red); }
+.callout[data-callout="infested"] { border-left-color: var(--infested-pink); }
+.callout[data-callout="cephalon"] { border-left-color: var(--corpus-blue); }
+.callout[data-callout="void"] { border-left-color: var(--tenno-white); background: rgba(51, 153, 255, 0.03); }
+
+/* ===== INPUT FIELDS - CONSOLE TERMINAL ===== */
+:root {
+  --input-focus-border-color: #3399FF;
+  --input-focus-outline: 1px solid rgba(51, 153, 255, 0.3);
+  --input-hover-border-color: #00CCFF;
+}
+
+input, textarea, select {
+  background: var(--void-deep);
+  border: 1px solid var(--void-border);
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: var(--text-normal);
+  font-family: var(--font-mono);
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--tenno-blue);
+  box-shadow: none;
+}
+
+input:hover, textarea:hover, select:hover {
+  border-color: var(--tenno-cyan);
+}
+
+/* ===== BUTTONS - GEAR / FOUNDRY ===== */
+button, .modal button {
+  background: linear-gradient(135deg, var(--void-surface), var(--void-deep));
+  border: 1px solid var(--void-border);
+  border-radius: 4px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: var(--font-display);
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  transition: all 0.1s ease;
+}
+
+button:hover, .modal button:hover {
+  background: linear-gradient(135deg, var(--void-elevated), var(--void-surface));
+  border-color: var(--tenno-blue);
+  color: var(--tenno-cyan);
+}
+
+button.mod-cta {
+  background: linear-gradient(135deg, var(--tenno-blue), var(--tenno-deep));
+  border: none;
+  color: var(--void-black);
+}
+
+button.mod-cta:hover {
+  background: linear-gradient(135deg, var(--tenno-cyan), var(--tenno-blue));
+}
+
+/* ===== CHECKBOXES - NODE ACTIVATION ===== */
+input[type="checkbox"] {
+  width: 14px;
+  height: 14px;
+  background: var(--void-deep);
+  border: 1px solid var(--void-border);
+  border-radius: 2px;
+  transition: all 0.1s ease;
+}
+
+input[type="checkbox"]:hover {
+  border-color: var(--tenno-blue);
+}
+
+input[type="checkbox"]:checked {
+  background: var(--tenno-blue);
+  border-color: var(--tenno-blue);
+  position: relative;
+}
+
+input[type="checkbox"]:checked::after {
+  content: "✓";
+  color: var(--void-black);
+  font-size: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ===== SCROLLBAR - WARFRAME UI ===== */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030305;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--void-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--tenno-blue);
+}
+
+/* ===== STATUS BAR - MISSION HUD ===== */
+.status-bar {
+  background: #030305;
+  border-top: 1px solid var(--void-border);
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  height: 26px;
+  padding: 0 12px;
+}
+
+.status-bar-item {
+  color: var(--text-faint);
+  transition: all 0.1s ease;
+}
+
+.status-bar-item:hover {
+  color: var(--tenno-blue);
+}
+
+/* ===== MODALS - RELIC STATION ===== */
+.modal {
+  background: var(--void-surface);
+  border: 1px solid var(--void-border);
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
+}
+
+.modal-title {
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--font-display);
+  color: var(--tenno-cyan);
+}
+
+.modal-close-button {
+  color: var(--text-faint);
+  transition: all 0.1s ease;
+}
+
+.modal-close-button:hover {
+  color: var(--sentient-red);
+}
+
+/* ===== DROPDOWNS & SUGGESTIONS - MARKET / INVENTORY ===== */
+.suggestion-container {
+  background: var(--void-elevated);
+  border: 1px solid var(--void-border);
+  border-radius: 6px;
+}
+
+.suggestion-item {
+  padding: 8px 12px;
+  font-size: 13px;
+  color: var(--text-muted);
+  transition: all 0.1s ease;
+}
+
+.suggestion-item.is-selected {
+  background: rgba(51, 153, 255, 0.1);
+  color: var(--tenno-cyan);
+}
+
+/* ===== TAGS - MOD / RELIC RARITY ===== */
+.tag {
+  background: var(--void-deep);
+  border: 1px solid var(--void-border);
+  color: var(--text-muted);
+  border-radius: 12px;
+  padding: 2px 10px;
+  font-size: 10px;
+  font-weight: 500;
+  transition: all 0.1s ease;
+}
+
+.tag:hover {
+  background: var(--tenno-blue);
+  color: var(--void-black);
+  border-color: var(--tenno-blue);
+}
+
+/* Rarity tags */
+.tag[data-rarity="common"] { color: var(--text-muted); }
+.tag[data-rarity="uncommon"] { color: var(--corpus-teal); }
+.tag[data-rarity="rare"] { color: var(--tenno-blue); }
+.tag[data-rarity="legendary"] { color: var(--orokin-gold); }
+.tag[data-rarity="prime"] { background: linear-gradient(135deg, var(--orokin-gold), var(--orokin-bright)); color: var(--void-black); }
+
+/* ===== HEADINGS - QUEST / NODE NAMES ===== */
+.markdown-preview-view h1 {
+  color: var(--tenno-cyan);
+  font-weight: 600;
+  font-family: var(--font-display);
+  font-size: 24px;
+  letter-spacing: 1px;
+  border-bottom: 1px solid var(--void-border);
+  padding-bottom: 8px;
+  margin-top: 28px;
+  margin-bottom: 16px;
+}
+
+.markdown-preview-view h2 {
+  color: var(--orokin-gold);
+  font-weight: 600;
+  font-family: var(--font-display);
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+.markdown-preview-view h3 {
+  color: var(--corpus-teal);
+  font-weight: 500;
+  font-family: var(--font-display);
+  font-size: 18px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.markdown-preview-view h4 {
+  color: var(--text-normal);
+  font-weight: 500;
+  font-size: 16px;
+  margin-top: 16px;
+}
+
+/* ===== TABLES - DATA TABLET ===== */
+.markdown-preview-view table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 16px 0;
+  background: var(--void-surface);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.markdown-preview-view th {
+  background: var(--void-deep);
+  color: var(--tenno-cyan);
+  font-weight: 600;
+  padding: 10px 12px;
+  border: 1px solid var(--void-border);
+  font-family: var(--font-display);
+  font-size: 12px;
+}
+
+.markdown-preview-view td {
+  padding: 8px 12px;
+  border: 1px solid var(--void-border);
+  color: var(--text-muted);
+}
+
+/* ===== LISTS - CODEX ENTRIES ===== */
+.markdown-preview-view ul,
+.markdown-preview-view ol {
+  padding-left: 24px;
+  color: var(--text-muted);
+}
+
+.markdown-preview-view li {
+  margin: 4px 0;
+  line-height: 1.6;
+}
+
+/* ===== HORIZONTAL RULE - VOID FISSURE ===== */
+.markdown-preview-view hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--tenno-blue), var(--orokin-gold), var(--tenno-blue), transparent);
+  margin: 24px 0;
+}
+
+/* ===== EMBEDS - RELIC DIMENSIONS ===== */
+.markdown-embed {
+  border-left: 2px solid var(--tenno-blue);
+  border-radius: 6px;
+  background: rgba(51, 153, 255, 0.02);
+  padding: 8px;
+}
+
+.markdown-embed-title {
+  font-weight: 600;
+  color: var(--orokin-gold);
+  font-size: 12px;
+}
+
+/* ===== SEARCH - SCANNER MODE ===== */
+.search-result-file-match {
+  background: rgba(51, 153, 255, 0.05);
+  border-left: 2px solid var(--tenno-blue);
+  border-radius: 4px;
+  margin: 4px 0;
+}
+
+.search-result-file-matched-text {
+  background: rgba(51, 153, 255, 0.2);
+  color: var(--tenno-cyan);
+  border-radius: 2px;
+}
+
+/* ===== TOOLTIPS - CEPHALON GUIDANCE ===== */
+.tooltip {
+  background: var(--void-elevated);
+  border: 1px solid var(--void-border);
+  color: var(--tenno-cyan);
+  font-size: 11px;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+}
+
+/* ===== GRAPH VIEW - ORIGIN SYSTEM STAR CHART ===== */
+.graph-view.color-fill {
+  color: var(--text-faint);
+}
+
+.graph-view.color-fill-unavailable {
+  color: var(--void-border);
+}
+
+.graph-view.color-line {
+  color: var(--void-elevated);
+}
+
+.graph-view.color-fill-highlight {
+  color: var(--tenno-blue);
+}
+
+.graph-view.color-line-highlight {
+  color: var(--orokin-gold);
+}
+
+/* ===== RESIZE HANDLES - WARFRAME UI BORDERS ===== */
+.workspace-split .workspace-leaf-resize-handle {
+  background: var(--void-border);
+  width: 2px;
+}
+
+.workspace-split .workspace-leaf-resize-handle:hover {
+  background: var(--tenno-blue);
+}
+
+/* ===== VIEW HEADERS - NAVIGATION UI ===== */
+.view-header {
+  border-bottom: 1px solid var(--void-border);
+  background: var(--void-black);
+}
+
+.view-header-title {
+  font-size: 13px;
+  font-weight: 600;
+  font-family: var(--font-display);
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+
+/* ===== ACTIVE PANE - FOCUSED NODE ===== */
+.workspace-leaf.mod-active .view-header {
+  background: transparent;
+}
+
+.workspace-leaf.mod-active .view-header-title {
+  color: var(--tenno-cyan);
+}
+
+/* ===== SETTINGS - ORDIS CONFIGURATION ===== */
+.vertical-tab-header {
+  background: var(--void-black);
+  border-right: 1px solid var(--void-border);
+}
+
+.vertical-tab-nav-item {
+  color: var(--text-muted);
+  border-radius: 4px;
+  margin: 2px 8px;
+  padding: 6px 12px;
+  transition: all 0.1s ease;
+}
+
+.vertical-tab-nav-item.is-active {
+  background: rgba(51, 153, 255, 0.1);
+  color: var(--tenno-cyan);
+}
+
+.vertical-tab-nav-item:hover:not(.is-active) {
+  background: rgba(51, 153, 255, 0.05);
+  color: var(--text-normal);
+}
+
+/* ===== IMAGES - CAPTURA STYLE ===== */
+.markdown-preview-view img {
+  border-radius: 6px;
+  border: 1px solid var(--void-border);
+}
+
+/* ===== ACCESSIBILITY ===== */
+@media (prefers-contrast: more) {
+  body {
+    --tenno-blue: #44AAFF;
+    --orokin-gold: #FFDD55;
+  }
+}
+
+/* ===== NO DISTRACTIONS - FOCUS MODE ===== */
+body.focus-mode .workspace-ribbon,
+body.focus-mode .status-bar,
+body.focus-mode .view-header {
+  opacity: 0.15;
+}
+
+body.focus-mode .workspace-ribbon:hover,
+body.focus-mode .status-bar:hover,
+body.focus-mode .view-header:hover {
+  opacity: 0.8;
+}

@@ -1,0 +1,267 @@
+body {
+	--radius-s: 0px;
+	--radius-m: 0px;
+	--radius-l: 0px;
+	--input-radius: 0px;
+	--tab-radius-active: 0px;
+	--checkbox-radius: 0px;
+	--toggle-radius: 0px;
+	--toggle-thumb-radius: 0px;
+	--slider-thumb-radius: 0px;
+}
+
+.workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
+	display: none;
+}
+
+svg * {
+	stroke-linecap: square;
+	stroke-linejoin: miter;
+	rx: 0;
+	ry: 0;
+}
+
+.menu {
+	padding: var(--size-2-1);
+}
+
+.menu-item {
+	padding: var(--size-4-1) var(--size-4-2);
+}
+
+.menu-separator {
+	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
+}
+
+/* MAD MAX: FURY ROAD - Wasteland Warrior */
+/* Rusted chrome, war paint white, guzzoline green, blood red */
+
+body {
+  /* ===== WASTELAND COLOR PALETTE ===== */
+  --wasteland-dust: #C4A67A;
+  --rust-orange: #B85C1A;
+  --rust-dark: #7A2E0A;
+  --chrome-silver: #9AA6B0;
+  --chrome-dark: #5A6670;
+  --war-paint: #F0EDE4;
+  --guzzoline-green: #4A7A3A;
+  --blood-red: #AA2E2E;
+  --void-black: #0F0F0A;
+  --desert-sky: #D4B88A;
+  
+  /* Core backgrounds - Dust and void */
+  --background-primary: #12120E;
+  --background-primary-alt: #1A1A14;
+  --background-secondary: #0E0E0A;
+  --background-secondary-alt: #161612;
+  
+  /* Text - Battle-worn */
+  --text-normal: var(--war-paint);
+  --text-muted: var(--chrome-silver);
+  --text-faint: var(--rust-orange);
+  --text-accent: var(--guzzoline-green);
+  --text-accent-hover: #5A8A4A;
+  --text-error: var(--blood-red);
+  
+  /* Interactive - Salvaged tech */
+  --interactive-accent: var(--rust-orange);
+  --interactive-accent-hover: #D46C2A;
+  --interactive-normal: #1A1A14;
+  --interactive-hover: #2A2A1E;
+  
+  /* Borders - Rusted edges */
+  --background-modifier-border: var(--rust-dark);
+  --background-modifier-border-hover: var(--rust-orange);
+  
+  /* Effects */
+  --chrome-shine: linear-gradient(135deg, #9AA6B0, #5A6670);
+  --wasteland-heat: 0 0 5px rgba(184, 92, 26, 0.3);
+  
+  --ribbon-background: #0A0A08;
+}
+
+/* ===== DUST PARTICLE EFFECT ===== */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background-image: radial-gradient(circle at 10% 20%, rgba(196, 166, 122, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px;
+  animation: dust 4s linear infinite;
+  z-index: 999;
+}
+
+@keyframes dust {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(20px, 20px); }
+}
+
+/* ===== FOLDER DROPDOWNS - WAR BOY CASTE SYSTEM ===== */
+.nav-folder-title {
+  color: var(--chrome-silver);
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 11px;
+  transition: all 0.15s;
+}
+
+.nav-folder-title:hover {
+  color: var(--war-paint);
+  text-shadow: var(--wasteland-heat);
+  background: linear-gradient(90deg, rgba(184, 92, 26, 0.15), transparent);
+}
+
+/* Depth = War Boy ranks */
+.nav-folder > .nav-folder-title { color: var(--war-paint); font-size: 12px; }
+.nav-folder .nav-folder > .nav-folder-title { color: var(--guzzoline-green); }
+.nav-folder .nav-folder .nav-folder > .nav-folder-title { color: var(--rust-orange); }
+
+.nav-folder-collapse-indicator {
+  color: var(--rust-orange);
+}
+
+.nav-folder-collapse-indicator:hover {
+  color: var(--war-paint);
+  transform: scale(1.2);
+}
+
+/* ===== ACTIVE TAB - WITNESS ME! ===== */
+.workspace-tab-header.is-active {
+  border-bottom: 3px solid var(--rust-orange);
+  background: linear-gradient(180deg, rgba(184, 92, 26, 0.15), transparent);
+}
+
+.workspace-tab-header.is-active .workspace-tab-header-inner {
+  color: var(--war-paint);
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* ===== CHROME SCROLLBAR ===== */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #0A0A08; }
+::-webkit-scrollbar-thumb { 
+  background: var(--chrome-silver);
+  border-radius: 0;
+  border: 1px solid var(--rust-dark);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--war-paint); }
+
+/* ===== CODE - GUZZOLINE READOUT ===== */
+.markdown-source-view .cm-line,
+.markdown-preview-view pre {
+  background: #0A0A08;
+  border-left: 4px solid var(--guzzoline-green);
+  font-family: 'Courier New', monospace;
+}
+
+.cm-keyword { color: var(--rust-orange); }
+.cm-string { color: var(--guzzoline-green); }
+.cm-number { color: var(--chrome-silver); }
+
+/* ===== BLOOD RED ACTIVE LINE ===== */
+.cm-active {
+  background: linear-gradient(90deg, rgba(170, 46, 46, 0.1), transparent);
+  border-left: 2px solid var(--blood-red);
+}
+
+/* ===== RUSTED INPUTS ===== */
+:root {
+  --input-focus-border-color: #B85C1A;
+  --input-focus-outline: 2px solid rgba(184, 92, 26, 0.3);
+  --input-hover-border-color: #D46C2A;
+}
+
+input, textarea, select {
+  background: #0A0A08;
+  border: 1px solid var(--rust-dark);
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--rust-orange) !important;
+  box-shadow: var(--wasteland-heat);
+}
+
+/* ===== BUTTONS - SALVAGED TECH ===== */
+button, .modal button {
+  background: #1A1A14;
+  border: 1px solid var(--rust-orange);
+  color: var(--chrome-silver);
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 11px;
+  transition: all 0.15s;
+}
+
+button:hover, .modal button:hover {
+  background: #2A2A1E;
+  border-color: var(--war-paint);
+  color: var(--war-paint);
+  transform: translateY(-1px);
+  box-shadow: var(--wasteland-heat);
+}
+
+/* ===== STATUS BAR - WAR RIG STATUS ===== */
+.status-bar {
+  background: #0A0A08;
+  border-top: 2px solid var(--rust-orange);
+  color: var(--chrome-silver);
+  font-family: monospace;
+  text-transform: uppercase;
+}
+
+.status-bar::before {
+  content: "⚙️ WAR RIG: OPERATIONAL ⚙️ GUZZOLINE: 47% ⚙️";
+  position: absolute;
+  left: 10px;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+/* ===== BLOCKQUOTES - HISTORY MAN ===== */
+.markdown-preview-view blockquote {
+  border-left: 4px solid var(--rust-orange);
+  background: rgba(184, 92, 26, 0.08);
+  padding: 12px 20px;
+  font-family: 'Courier New', monospace;
+}
+
+/* ===== CHECKBOXES - WAR BOY BRANDING ===== */
+input[type="checkbox"] {
+  background: #0A0A08;
+  border: 2px solid var(--rust-orange);
+  border-radius: 0;
+}
+
+input[type="checkbox"]:checked {
+  background: var(--guzzoline-green);
+  border-color: var(--guzzoline-green);
+}
+
+/* ===== LINKS - WASTELAND SIGNALS ===== */
+.cm-hmd-internal-link, .internal-link {
+  color: var(--guzzoline-green);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--guzzoline-green);
+}
+
+.cm-hmd-internal-link:hover, .internal-link:hover {
+  color: var(--rust-orange);
+  border-bottom-color: var(--rust-orange);
+}
+
+/* ===== TABS - SHINY AND CHROME ===== */
+.workspace-tab-header {
+  transition: all 0.15s;
+}
+
+.workspace-tab-header:hover {
+  background: rgba(184, 92, 26, 0.1);
+}
+
+/* Manifest for Mad Max: Fury Road */

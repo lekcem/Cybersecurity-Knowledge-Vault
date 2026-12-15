@@ -1,0 +1,327 @@
+body {
+	--radius-s: 0px;
+	--radius-m: 0px;
+	--radius-l: 0px;
+	--input-radius: 0px;
+	--tab-radius-active: 0px;
+	--checkbox-radius: 0px;
+	--toggle-radius: 0px;
+	--toggle-thumb-radius: 0px;
+	--slider-thumb-radius: 0px;
+}
+
+.workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
+	display: none;
+}
+
+svg * {
+	stroke-linecap: square;
+	stroke-linejoin: miter;
+	rx: 0;
+	ry: 0;
+}
+
+.menu {
+	padding: var(--size-2-1);
+}
+
+.menu-item {
+	padding: var(--size-4-1) var(--size-4-2);
+}
+
+.menu-separator {
+	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
+}
+
+/* NORTHERN LIGHTS - Aurora Borealis */
+/* Arctic night sky, dancing curtains of green and purple, starry serenity */
+
+body {
+  /* ===== AURORA PALETTE ===== */
+  --arctic-night: #0A0E1A;
+  --deep-sky: #0F1626;
+  --aurora-green: #4AEAA4;
+  --aurora-green-bright: #7AFFC4;
+  --aurora-green-deep: #2AA870;
+  --aurora-purple: #9B6DFF;
+  --aurora-pink: #FF6BC2;
+  --star-white: #E8F0F8;
+  --constellation-blue: #5A7D9A;
+  --ice-blue: #8BB8D0;
+  
+  /* Core backgrounds - Arctic night */
+  --background-primary: #0A0E1A;
+  --background-primary-alt: #0F1626;
+  --background-secondary: #080C16;
+  --background-secondary-alt: #0D1220;
+  
+  /* Text - Star light */
+  --text-normal: var(--star-white);
+  --text-muted: var(--constellation-blue);
+  --text-faint: #3A4A6A;
+  --text-accent: var(--aurora-green);
+  --text-accent-hover: var(--aurora-green-bright);
+  
+  /* Interactive */
+  --interactive-accent: var(--aurora-purple);
+  --interactive-accent-hover: var(--aurora-pink);
+  --interactive-normal: #121A2A;
+  --interactive-hover: #1A2438;
+  
+  /* Borders - Subtle ice */
+  --background-modifier-border: #1A2440;
+  --background-modifier-border-hover: var(--aurora-green);
+  
+  /* Aurora effects */
+  --aurora-glow-green: 0 0 15px rgba(74, 234, 164, 0.3);
+  --aurora-glow-purple: 0 0 15px rgba(155, 109, 255, 0.3);
+  --star-twinkle: 0 0 3px rgba(232, 240, 248, 0.5);
+  
+  --ribbon-background: #060912;
+}
+
+/* ===== ANIMATED AURORA BACKGROUND ===== */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: 
+    linear-gradient(180deg, 
+      transparent 0%,
+      rgba(74, 234, 164, 0.03) 20%,
+      rgba(155, 109, 255, 0.03) 40%,
+      transparent 60%
+    );
+  animation: auroraWave 8s ease-in-out infinite;
+  z-index: 999;
+}
+
+@keyframes auroraWave {
+  0%, 100% { transform: translateX(0) translateY(0); opacity: 0.5; }
+  25% { transform: translateX(2%) translateY(-2%); opacity: 0.8; }
+  50% { transform: translateX(-1%) translateY(-1%); opacity: 0.6; }
+  75% { transform: translateX(1%) translateY(1%); opacity: 0.7; }
+}
+
+/* Second aurora layer */
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: 
+    linear-gradient(135deg,
+      transparent 0%,
+      rgba(255, 107, 194, 0.02) 30%,
+      rgba(74, 234, 164, 0.02) 60%,
+      transparent 100%
+    );
+  animation: auroraSway 12s ease-in-out infinite;
+  z-index: 999;
+}
+
+@keyframes auroraSway {
+  0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.4; }
+  50% { transform: scale(1.05) rotate(1deg); opacity: 0.7; }
+}
+
+/* ===== FOLDER DROPDOWNS - AURORA CURTAINS ===== */
+.nav-folder-title {
+  color: var(--constellation-blue);
+  transition: all 0.3s ease;
+}
+
+.nav-folder-title:hover {
+  color: var(--aurora-green);
+  text-shadow: var(--aurora-glow-green);
+  background: linear-gradient(90deg, rgba(74, 234, 164, 0.08), transparent);
+}
+
+/* Folder depth - aurora intensity */
+.nav-folder > .nav-folder-title { color: var(--aurora-green); }
+.nav-folder .nav-folder > .nav-folder-title { color: var(--aurora-purple); }
+.nav-folder .nav-folder .nav-folder > .nav-folder-title { color: var(--aurora-pink); }
+
+.nav-folder-collapse-indicator {
+  color: var(--aurora-green);
+  transition: all 0.2s;
+}
+
+.nav-folder-collapse-indicator:hover {
+  color: var(--aurora-purple);
+  transform: scale(1.1);
+}
+
+/* ===== ACTIVE TAB - AURORA BOREALIS ===== */
+.workspace-tab-header.is-active {
+  border-bottom: 2px solid var(--aurora-green);
+  background: linear-gradient(180deg, rgba(74, 234, 164, 0.08), transparent);
+  box-shadow: inset 0 -1px 0 var(--aurora-green);
+}
+
+.workspace-tab-header.is-active .workspace-tab-header-inner {
+  color: var(--aurora-green-bright);
+  text-shadow: var(--aurora-glow-green);
+}
+
+/* ===== STARFIELD SCROLLBAR ===== */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #060912; }
+::-webkit-scrollbar-thumb { 
+  background: linear-gradient(180deg, var(--aurora-green), var(--aurora-purple));
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover { 
+  background: linear-gradient(180deg, var(--aurora-green-bright), var(--aurora-pink));
+}
+
+/* ===== CODE - CONSTELLATION READOUT ===== */
+.markdown-source-view .cm-line,
+.markdown-preview-view pre {
+  background: #060912;
+  border-left: 3px solid var(--aurora-green);
+  border-radius: 0 12px 12px 0;
+  font-family: 'Fira Code', monospace;
+}
+
+.cm-keyword { color: var(--aurora-purple); }
+.cm-string { color: var(--aurora-green); }
+.cm-function { color: var(--aurora-pink); }
+.cm-comment { color: var(--constellation-blue); font-style: italic; }
+
+/* ===== STAR TWINKLE ON ACTIVE LINE ===== */
+.cm-active {
+  background: linear-gradient(90deg, rgba(74, 234, 164, 0.05), transparent);
+  border-left: 2px solid var(--aurora-green);
+}
+
+/* ===== AURORA INPUT FIELDS ===== */
+:root {
+  --input-focus-border-color: #4AEAA4;
+  --input-focus-outline: 2px solid rgba(74, 234, 164, 0.25);
+  --input-hover-border-color: #7AFFC4;
+}
+
+input, textarea, select {
+  background: #0A0E1A;
+  border: 1px solid #1A2440;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--aurora-green) !important;
+  box-shadow: var(--aurora-glow-green);
+}
+
+/* ===== MAGICAL BUTTONS ===== */
+button, .modal button {
+  background: linear-gradient(135deg, #121A2A, #0D1220);
+  border: 1px solid var(--aurora-purple);
+  color: var(--constellation-blue);
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+button:hover, .modal button:hover {
+  background: linear-gradient(135deg, #1A2438, #121A2A);
+  border-color: var(--aurora-green);
+  color: var(--aurora-green-bright);
+  box-shadow: var(--aurora-glow-green);
+  transform: translateY(-1px);
+}
+
+/* ===== STATUS BAR - ARCTIC STATION ===== */
+.status-bar {
+  background: #060912;
+  border-top: 1px solid var(--aurora-green);
+  color: var(--constellation-blue);
+}
+
+.status-bar::before {
+  content: "🌌 AURORA ACTIVE • 68°N • MAGICAL NIGHT 🌠";
+  position: absolute;
+  left: 10px;
+  opacity: 0.6;
+  font-size: 10px;
+  animation: starTwinkle 3s infinite;
+}
+
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+/* ===== NORTHERN LIGHTS BLOCKQUOTES ===== */
+.markdown-preview-view blockquote {
+  border-left: 4px solid var(--aurora-purple);
+  background: linear-gradient(90deg, rgba(155, 109, 255, 0.08), transparent);
+  padding: 12px 24px;
+  border-radius: 0 12px 12px 0;
+}
+
+/* ===== MAGICAL CHECKBOXES ===== */
+input[type="checkbox"] {
+  background: #0A0E1A;
+  border: 1px solid var(--aurora-purple);
+  border-radius: 50%;
+  transition: all 0.2s;
+}
+
+input[type="checkbox"]:checked {
+  background: var(--aurora-green);
+  border-color: var(--aurora-green);
+  box-shadow: var(--aurora-glow-green);
+  transform: scale(1.05);
+}
+
+/* ===== LINKS - AURORA TRAILS ===== */
+.cm-hmd-internal-link, .internal-link {
+  color: var(--aurora-green);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--aurora-green);
+  transition: all 0.2s;
+}
+
+.cm-hmd-internal-link:hover, .internal-link:hover {
+  color: var(--aurora-pink);
+  border-bottom-color: var(--aurora-pink);
+  text-shadow: var(--aurora-glow-purple);
+}
+
+/* ===== GRAPH VIEW - STAR CONSTELLATIONS ===== */
+.graph-view.color-fill { color: var(--aurora-green); }
+.graph-view.color-line { color: var(--constellation-blue); }
+.graph-view.color-fill-highlight { color: var(--aurora-pink); }
+.graph-view.color-line-highlight { color: var(--aurora-purple); }
+
+/* ===== TAGS - AURORA LABELS ===== */
+.tag {
+  background: rgba(74, 234, 164, 0.1);
+  border: 1px solid var(--aurora-green);
+  color: var(--aurora-green);
+  border-radius: 20px;
+  transition: all 0.2s;
+}
+
+.tag:hover {
+  background: rgba(155, 109, 255, 0.15);
+  border-color: var(--aurora-purple);
+  color: var(--aurora-purple);
+  transform: translateY(-1px);
+}
+
+/* ===== PROGRESS - AURORA INTENSITY ===== */
+progress {
+  accent-color: var(--aurora-green);
+}
+progress::-webkit-progress-value {
+  background: linear-gradient(90deg, var(--aurora-green), var(--aurora-purple));
+}
+
+/* Manifest for Northern Lights */

@@ -1,0 +1,101 @@
+🛡️ Cybersecurity & Penetration Testing
+Web Application Security
+https://portswigger.net/burp
+https://portswigger.net/burp/documentation/desktop/penetration-testing
+https://jwt.io/
+https://www.jwt.io/
+Exploitation & Vulnerability Research
+https://www.exploit-db.com/
+https://dorksearch.com/
+Malware Analysis & Incident Response
+https://id-ransomware.malwarehunterteam.com/
+https://www.malwaretech.com/
+Phone & Telecom Recon
+https://demo.phoneinfoga.crvx.fr/
+Security Books & References
+https://security-books.notion.site/
+🌐 OSINT & Reconnaissance
+WHOIS & Registry Lookups
+https://query.milacnic.lacnic.net/home
+Website Reputation & Intelligence
+http://www.urlvoid.com/scan/cxc.org
+http://www.wmtips.com/tools/info/?url=cxc.org
+https://themarkup.org/blacklight?url=cxc.org
+https://transparencyreport.google.com/safe-browsing/search?url=cxc.org
+Phone Number Intelligence
+https://whosenumber.info/trinidad_and_tobago/b_mobile/18687/490
+🎓 Cybersecurity Learning Platforms
+Beginner Learning
+https://www.hacker101.com/start-here
+https://www.hacksplaining.com/lessons
+Structured Training
+https://academy.hackthebox.com/app/dashboard
+https://academy.hackthebox.com/app/library/modules
+https://app.letsdefend.io/training/lessons/windows-memory-forensics
+https://www.offsec.com/
+CTF Training
+https://ctf.hacker101.com/ctf
+🎯 Practice Labs & Vulnerable Applications
+CTF Platforms
+https://ctf.hacker101.com/ctf
+https://academy.hackthebox.com/app/dashboard
+Vulnerable Applications
+https://public-firing-range.appspot.com/
+🐞 Bug Bounty
+Platforms
+https://www.bugcrowd.com/
+Learning
+https://www.hacker101.com/start-here
+https://ctf.hacker101.com/ctf
+🧠 Digital Forensics
+Memory Analysis
+https://app.letsdefend.io/training/lessons/windows-memory-forensics
+💻 Linux, Windows & System Administration
+PowerShell
+https://www.tutorialspoint.com/powershell/index.htm
+Windows Administration
+https://www.lifewire.com/list-of-command-prompt-commands-4092302
+Linux Administration
+https://www.tecmint.com/
+Networking & Routers
+https://192-168-1-1ip.mobi/default-router-passwords-list/
+💻 Programming & Computer Science
+Coding Practice
+https://leetcode.com/
+https://www.keybr.com/
+Algorithms
+https://www.hackerearth.com/practice/algorithms/searching/binary-search/tutorial/
+🤖 AI & Machine Learning
+AI Models
+https://huggingface.co/microsoft/Phi-3-mini-4k-instruct-gguf/blob/main/Phi-3-mini-4k-instruct-q4.gguf
+AI Writing Tools
+https://www.humanizeai.pro/
+🎨 Design & Development Tools
+Diagramming
+https://app.diagrams.net/
+Graphics & Design
+https://logosbynick.com/inkscape/
+Text & ASCII Art
+https://fsymbols.com/
+https://patorjk.com/software/taag/
+🔍 SEO & Website Analysis
+SEO Testing
+https://seositecheckup.com/tools/sitemap-test
+Performance Monitoring
+https://seektime.app/
+☁️ Hosting, Domains & Website Management
+Hosting Control Panel
+https://mi3-ts1.a2hosting.com:2083/cpsess3545339038/frontend/jupiter/softaculous/index.live.php?act=wordpress&insid=26_81403
+🖥️ Hardware & Drivers
+Device Drivers
+https://pcsupport.lenovo.com/tt/en/products/laptops-and-netbooks/3-series/ideapad-3-14iml05/81wa/81wa00b1us/pf2e3w6a/downloads/driver-list/component?name=Mouse,%20Touchpad,%20Keyboard%20and%20Pen&id=39D5D4E5-00B9-4FAA-9E83-DB725143192A
+📖 General Learning & Reference
+Technology References
+https://www.ceos3c.com/
+https://en.wikipedia.org/wiki/List_of_file_formats
+https://www.computerhope.com/issues/ch001789.htm
+🎭 Entertainment & Miscellaneous
+Internet Culture
+https://tvtropes.org/pmwiki/pmwiki.php/Main/RulesOfTheInternet
+Social Media
+https://x.com/TheSimpsons/status/1741549793619395053

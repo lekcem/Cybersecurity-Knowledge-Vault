@@ -1,0 +1,11 @@
+{
+	"id": "calendar-plugin",
+	"name": "Calendar Plugin",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "A simple calendar plugin for Obsidian.",
+	"author": "Lekcem",
+	"authorUrl": "https://github.com/lekcem/obsidian-plugin-collections",
+	"fundingUrl": "https://github.com/lekcem/obsidian-plugin-collections",
+	"isDesktopOnly": false
+}
