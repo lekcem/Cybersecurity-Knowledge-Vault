@@ -11,10 +11,12 @@
             "id": "3777dda25ef2fab4",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "MrOperator3612/lectures/week 1 Security_Operations_Foundations.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "week 1 Security_Operations_Foundations"
             }
           }
         ]
@@ -51,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "3612",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -187,22 +189,26 @@
   },
   "active": "3777dda25ef2fab4",
   "lastOpenFiles": [
-    "MrOperator3612/lectures/INFO3612-Search Engine Dorking2026.pdf",
-    "MrOperator3612/notes/5 Core Domain Hubs.md",
+    "MrOperator3612/lectures/Lab#10NetworkTrafficAnalysis_and_DigitalForensics16.11.2026.pdf",
     "MrOperator3612/notes/Command Reference Cheat-Sheet.md",
     "MrOperator3612/notes/Cybersecurity Operations & Incident Management — Obsidian Knowledge Vault.md",
+    "MrOperator3612/notes/Domain 1 - SOC Ops & Threat Intelligence.md",
+    "MrOperator3612/notes/Domain 4 - System Hardening & Access Control.md",
+    "MrOperator3612/notes/note 7.md",
+    "MrOperator3612/notes/note 13.md",
+    "MrOperator3612/notes/Domain 5 - Cloud Security & Incident Forensics.md",
+    "MrOperator3612/notes/note 2.md",
+    "MrOperator3612/lectures/Search Engine Dorking2026.pdf",
+    "MrOperator3612/lectures/Lab#1 - SOC Fundamentals-Indicative Solution.pdf",
+    "MrOperator3612/notes/5 Core Domain Hubs.md",
     "INFO 3612 Master Index.md",
     "MrOperator3612/notes/note 1.md",
-    "MrOperator3612/notes/note 2.md",
     "MrOperator3612/lectures/Lab#5 Penetration Testing Reconnaissance, Scanning and Banner Grabbing.pdf",
     "MrOperator3612/lectures/Lab#4.pdf",
     "MrOperator3612/lectures/Lab#7_SEM_1_2026_PostExploistation.pdf",
     "MrOperator3612/notes/Domain 3 - Vulnerability Assessment & Security Reporting.md",
     "MrOperator3612/notes/Domain 2 - Reconnaissance & Active Scanning.md",
-    "MrOperator3612/notes/Domain 1 - SOC Ops & Threat Intelligence.md",
-    "MrOperator3612/notes/Domain 5 - Cloud Security & Incident Forensics.md",
     "MrOperator3612/notes/note 17.md",
-    "MrOperator3612/notes/Domain 4 - System Hardening & Access Control.md",
     "MrOperator3612/notes/note 25.md",
     "MrOperator3612/notes/note 21.md",
     "MrOperator3612/notes/note 16.md",
@@ -211,14 +217,11 @@
     "MrOperator3612/lectures/week 10 incident_response_digital_forensics_lectureV1.pdf",
     "MrOperator3612/notes/note 14.md",
     "MrOperator3612/notes/note 11.md",
-    "MrOperator3612/notes/note 7.md",
     "MrOperator3612/lectures/Lab#2_INFO3612_Wazuh_and_SIEM_Tutorial.pdf",
     "MrOperator3612/lectures/week 7 System Hardening Defensive Techniques.pdf",
     "MrOperator3612/lectures/week 8 Cloud Security Fundamentals.pdf",
     "Week 1 - Security Operations Foundations.md",
     "Attack Surface Reduction.md",
-    "MrOperator3612/lectures/week 1 Security_Operations_Foundations.pdf",
-    "MrOperator3612/notes/note 13.md",
     "MrOperator3612/notes/note 15.md",
     "Welcome.md",
     "info3612/notes/Security Operations Foundations.md",
