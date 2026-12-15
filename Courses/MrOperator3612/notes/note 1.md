@@ -1,4 +1,4 @@
-# **Note 1: [[INFO 3612 Master Index]]**
+# **Note 1: [[Master Index]]**
 
 - [[Domain 1 - SOC Ops & Threat Intelligence]]
 - [[Domain 2 - Reconnaissance & Active Scanning]]

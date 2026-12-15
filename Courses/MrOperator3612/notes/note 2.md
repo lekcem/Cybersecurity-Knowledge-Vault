@@ -1,9 +1,9 @@
-# Note 1: [[INFO 3612 Master Index]]
+# Note 1: [[Master Index]]
 
 # #course/index #cybersecurity/master
 
 ## Course Overview
-**INFO 3612: Cybersecurity Operations and Incident Management** covers defensive operations (SOC, SIEM, system hardening, cloud security, digital forensics) and ethical security evaluations (reconnaissance, active scanning, vulnerability management, security reporting).
+**Cybersecurity Operations and Incident Management** covers defensive operations (SOC, SIEM, system hardening, cloud security, digital forensics) and ethical security evaluations (reconnaissance, active scanning, vulnerability management, security reporting).
 
 ## Core Knowledge Domains (Graph Hubs)
 - [[Domain 1 - SOC Ops & Threat Intelligence]]

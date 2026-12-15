@@ -1,6 +1,6 @@
 #commands #cheat-sheet #kali #nmap #metasploit #wazuh #icacls #tcpdump #ufw #linux #windows
 
-This comprehensive command reference consolidates every terminal command, tool syntax, shell option, and script execution parameter contained across the **INFO 3612: Cybersecurity Operations and Incident Management** lecture series and laboratory modules (Labs 1–10).
+This comprehensive command reference consolidates every terminal command, tool syntax, shell option, and script execution parameter contained across the **Cybersecurity Operations and Incident Management** lecture series and laboratory modules (Labs 1–10).
 
 ---
 

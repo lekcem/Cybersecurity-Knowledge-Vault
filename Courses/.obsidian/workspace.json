@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "1d637bd406674253",
+        "id": "2e3c40c156858af4",
         "type": "tabs",
         "children": [
           {
-            "id": "6aa60c5c85f31555",
+            "id": "3777dda25ef2fab4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "info3612/notes/INFO 3612 Cybersecurity Operations & Incident Management — Obsidian Knowledge Vault.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "INFO 3612 Cybersecurity Operations & Incident Management — Obsidian Knowledge Vault"
+              "title": "New tab"
             }
           }
         ]
@@ -55,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "harvester",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -189,43 +185,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "6aa60c5c85f31555",
+  "active": "3777dda25ef2fab4",
   "lastOpenFiles": [
-    "info3612/notes/Command Reference Cheat-Sheet.md",
-    "info3612/lectures/Lab#5 Penetration Testing Reconnaissance, Scanning and Banner Grabbing.pdf",
-    "info3612/lectures/Lab#4.pdf",
-    "info3612/lectures/Lab#7_SEM_1_2026_PostExploistation.pdf",
-    "info3612/notes/5 Core Domain Hubs.md",
-    "info3612/notes/Domain 3 - Vulnerability Assessment & Security Reporting.md",
-    "info3612/notes/Domain 2 - Reconnaissance & Active Scanning.md",
-    "info3612/notes/Domain 1 - SOC Ops & Threat Intelligence.md",
-    "info3612/notes/Domain 5 - Cloud Security & Incident Forensics.md",
-    "info3612/notes/note 2.md",
-    "info3612/notes/note 17.md",
-    "info3612/notes/Domain 4 - System Hardening & Access Control.md",
-    "info3612/notes/INFO 3612 Cybersecurity Operations & Incident Management — Obsidian Knowledge Vault.md",
-    "info3612/notes/note 25.md",
-    "info3612/notes/note 21.md",
-    "info3612/notes/note 16.md",
+    "MrOperator3612/lectures/INFO3612-Search Engine Dorking2026.pdf",
+    "MrOperator3612/notes/5 Core Domain Hubs.md",
+    "MrOperator3612/notes/Command Reference Cheat-Sheet.md",
+    "MrOperator3612/notes/Cybersecurity Operations & Incident Management — Obsidian Knowledge Vault.md",
+    "INFO 3612 Master Index.md",
+    "MrOperator3612/notes/note 1.md",
+    "MrOperator3612/notes/note 2.md",
+    "MrOperator3612/lectures/Lab#5 Penetration Testing Reconnaissance, Scanning and Banner Grabbing.pdf",
+    "MrOperator3612/lectures/Lab#4.pdf",
+    "MrOperator3612/lectures/Lab#7_SEM_1_2026_PostExploistation.pdf",
+    "MrOperator3612/notes/Domain 3 - Vulnerability Assessment & Security Reporting.md",
+    "MrOperator3612/notes/Domain 2 - Reconnaissance & Active Scanning.md",
+    "MrOperator3612/notes/Domain 1 - SOC Ops & Threat Intelligence.md",
+    "MrOperator3612/notes/Domain 5 - Cloud Security & Incident Forensics.md",
+    "MrOperator3612/notes/note 17.md",
+    "MrOperator3612/notes/Domain 4 - System Hardening & Access Control.md",
+    "MrOperator3612/notes/note 25.md",
+    "MrOperator3612/notes/note 21.md",
+    "MrOperator3612/notes/note 16.md",
     "soc.md",
-    "info3612/lectures/Lab#3Reconnaissance  Scanning with Kali Linux.pdf",
-    "info3612/lectures/week 10 incident_response_digital_forensics_lectureV1.pdf",
-    "info3612/notes/note 14.md",
-    "info3612/notes/note 1.md",
-    "info3612/notes/note 11.md",
-    "info3612/notes/note 7.md",
-    "info3612/lectures/Lab#2_INFO3612_Wazuh_and_SIEM_Tutorial.pdf",
-    "info3612/lectures/week 7 System Hardening Defensive Techniques.pdf",
-    "info3612/lectures/week 8 Cloud Security Fundamentals.pdf",
+    "MrOperator3612/lectures/Lab#3Reconnaissance  Scanning with Kali Linux.pdf",
+    "MrOperator3612/lectures/week 10 incident_response_digital_forensics_lectureV1.pdf",
+    "MrOperator3612/notes/note 14.md",
+    "MrOperator3612/notes/note 11.md",
+    "MrOperator3612/notes/note 7.md",
+    "MrOperator3612/lectures/Lab#2_INFO3612_Wazuh_and_SIEM_Tutorial.pdf",
+    "MrOperator3612/lectures/week 7 System Hardening Defensive Techniques.pdf",
+    "MrOperator3612/lectures/week 8 Cloud Security Fundamentals.pdf",
     "Week 1 - Security Operations Foundations.md",
     "Attack Surface Reduction.md",
-    "info3612/lectures/week 1 Security_Operations_Foundations.pdf",
-    "info3612/notes/note 13.md",
-    "info3612/notes/note 15.md",
+    "MrOperator3612/lectures/week 1 Security_Operations_Foundations.pdf",
+    "MrOperator3612/notes/note 13.md",
+    "MrOperator3612/notes/note 15.md",
     "Welcome.md",
     "info3612/notes/Security Operations Foundations.md",
-    "info3612/notes/THREAT INTELLIGENCE & SIEM FUNDAMENTALS.md",
-    "info3612/lectures/week 2 Threat_Intelligence_and_SIEM_Fundamentals.pdf",
     "info3612/notes/Untitled.canvas"
   ]
 }
