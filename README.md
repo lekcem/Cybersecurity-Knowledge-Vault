@@ -1,5 +1,3 @@
-# Cybersecurity-Knowledge-Vault
-
 # The Repository of Questionable Knowledge
 
 If you are reading this, I'm dead... or not. Honestly, I haven't decided yet.
