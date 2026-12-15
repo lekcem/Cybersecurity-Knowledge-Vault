@@ -1,12 +1,12 @@
 [EXTRACTED DATA]
 
 Participant 1
-Name: Josiah Alexis
+Name: Ken Adams
 Image:
 https://myelearning.sta.uwi.edu/pluginfile.php/2100196/user/icon/boost/f2?rev=45865327
 
 Participant 2
-Name: Will Wattley
+Name: Rod Wayne
 Image:
 https://myelearning.sta.uwi.edu/pluginfile.php/2084095/user/icon/boost/f2?rev=45761510
 

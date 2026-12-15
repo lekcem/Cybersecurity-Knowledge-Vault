@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Bug Bounty/Web Bug Bounty.md",
+                "file": "HackRocks/Cybersecurity basics.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Web Bug Bounty"
+              "title": "Cybersecurity basics"
             }
           }
         ]
@@ -183,7 +183,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 417.5
+    "width": 417.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -197,8 +198,19 @@
       "calendar-plugin:Open calendar": false
     }
   },
-  "active": "25bd22f6e6de4be6",
+  "active": "a7d5b4290867801e",
   "lastOpenFiles": [
+    "Penetration tester (HTB)/Untitled.md",
+    "programs/Nikto.md",
+    "Script-commands/playlist downloader.md",
+    "Script-commands/Window Commands.md",
+    "Script-commands/xss payloads.md",
+    "Script-commands/known address lookup.md",
+    "Script-commands/IUW Participants extraction.md",
+    "Script-commands/Address lookup.md",
+    "calendar.md",
+    "Links.md",
+    "Bug Bounty/Web Bug Bounty.md",
     "Bug Bounty/Network Scanning.md",
     "Cisco (netacad)/Ethics_Decision_Tree.pdf",
     "Ethical Hacking/Layer 2.md",
@@ -209,15 +221,6 @@
     "Ethical Hacking/Subnetting.md",
     "repos/REPO Links.md",
     "repos/the-book-of-secret-knowledge.md",
-    "programs/Nikto.md",
-    "Script-commands/xss payloads.md",
-    "Script-commands/playlist downloader.md",
-    "Script-commands/IUW Participants extraction.md",
-    "Script-commands/Window Commands.md",
-    "Script-commands/Address lookup.md",
-    "Script-commands/known address lookup.md",
-    "Links.md",
-    "calendar.md",
     "Pasted image 20261208143738.png",
     "Pasted image 20261208143658.png",
     "Pasted image 20261208141528.png",
@@ -233,7 +236,6 @@
     "life",
     "SOC Analyst (letsdefend)/SOC Fundementals.md",
     "repos/reconFTW.md",
-    "Penetration tester (HTB)/Untitled.md",
     "HackRocks/Cybersecurity basics.md",
     "rentme/PentestTools-WebsiteScanner-report.pdf",
     "Cisco (netacad)",

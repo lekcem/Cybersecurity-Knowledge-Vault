@@ -1,9 +1,9 @@
 (async () => {
   const params = new URLSearchParams({
-    firstname: "meckel",
-    lastname: "khan",
-    mob: 9, // September
-    yob: 2004,
+    firstname: "john",
+    lastname: "doe",
+    mob: 10, // September
+    yob: 2000,
     list: "All", // All Constituencies
     "check-registration": "Check Registration & Polling Station"
   });

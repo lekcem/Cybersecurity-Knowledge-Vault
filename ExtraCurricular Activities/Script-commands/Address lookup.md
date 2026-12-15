@@ -2,7 +2,7 @@ https://ebctt.com/electoral-process/registration-look-up/
 
 
 (async () => {
-  const firstName = "rinard";
+  const firstName = "Jane";
   const lastName = "guy";
 
   for (let year = 2002; year <= 2003; year++) {
