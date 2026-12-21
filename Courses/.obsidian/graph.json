@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "soc",
+  "search": "",
   "showTags": true,
   "showAttachments": true,
   "hideUnresolved": true,
@@ -25,6 +25,6 @@
   "repelStrength": 12.8883099967437,
   "linkStrength": 1,
   "linkDistance": 228,
-  "scale": 0.7379216522319361,
+  "scale": 0.414396889151552,
   "close": false
 }

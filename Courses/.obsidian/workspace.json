@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "2e3c40c156858af4",
+        "id": "bffa9b862b334d7d",
         "type": "tabs",
         "children": [
           {
-            "id": "3777dda25ef2fab4",
+            "id": "99b6ede794fc2460",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "MrOperator3612/lectures/week 1 Security_Operations_Foundations.pdf"
+                "file": "MsMoney2000/lectures/ENTR2000- W6 (2026).pdf"
               },
               "icon": "lucide-file-text",
-              "title": "week 1 Security_Operations_Foundations"
+              "title": "ENTR2000- W6 (2026)"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "3612",
+                "query": "SQL",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -81,7 +81,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 431.1000061035156
   },
   "right": {
     "id": "05ea8ea8d8c46df8",
@@ -187,44 +187,44 @@
       "bases:Create new base": false
     }
   },
-  "active": "3777dda25ef2fab4",
+  "active": "99b6ede794fc2460",
   "lastOpenFiles": [
-    "MrOperator3612/lectures/Lab#10NetworkTrafficAnalysis_and_DigitalForensics16.11.2026.pdf",
-    "MrOperator3612/notes/Command Reference Cheat-Sheet.md",
-    "MrOperator3612/notes/Cybersecurity Operations & Incident Management — Obsidian Knowledge Vault.md",
-    "MrOperator3612/notes/Domain 1 - SOC Ops & Threat Intelligence.md",
-    "MrOperator3612/notes/Domain 4 - System Hardening & Access Control.md",
-    "MrOperator3612/notes/note 7.md",
-    "MrOperator3612/notes/note 13.md",
+    "MsMoney2000/lectures/ENTR2000- W4 (2026).pdf",
+    "MsMoney2000/lectures/ENTR2000_1_25.pdf",
+    "MsMoney2000/lectures/Unconfirmed 87622.crdownload",
+    "MsMoney2000/lectures/ENTR2000- W2 (2026).pdf",
+    "MsMoney2000/lectures/ENTR2000- W3 (2026).pdf",
+    "MsMoney2000/lectures/ENTR2000_week 11networking_on_the_Internet_2026_v2.pdf",
+    "MsMoney2000/lectures/ENTR2000_1_26.pdf",
+    "MsMoney2000/lectures/Unconfirmed 252084.crdownload",
+    "MsMoney2000/lectures/week 7.pdf",
+    "MsMoney2000/lectures/week 2 notes - formatted.pdf",
+    "MsMoney2000/lectures/ENTR2000- W6 (2026).pdf",
+    "MrOperator3612/notes/lab commands.md",
     "MrOperator3612/notes/Domain 5 - Cloud Security & Incident Forensics.md",
-    "MrOperator3612/notes/note 2.md",
-    "MrOperator3612/lectures/Search Engine Dorking2026.pdf",
-    "MrOperator3612/lectures/Lab#1 - SOC Fundamentals-Indicative Solution.pdf",
-    "MrOperator3612/notes/5 Core Domain Hubs.md",
-    "INFO 3612 Master Index.md",
     "MrOperator3612/notes/note 1.md",
-    "MrOperator3612/lectures/Lab#5 Penetration Testing Reconnaissance, Scanning and Banner Grabbing.pdf",
-    "MrOperator3612/lectures/Lab#4.pdf",
-    "MrOperator3612/lectures/Lab#7_SEM_1_2026_PostExploistation.pdf",
+    "MrOperator3612/notes/Cybersecurity Operations & Incident Management — Obsidian Knowledge Vault.md",
+    "MsMoney2000/notes/Domain_5_Accounting_Information_Systems_and_Financial_Contro.md",
+    "MsMoney2000/notes/Domain_1_ICT_Infrastructure_and_Hardware_Software.md",
+    "MsMoney2000/notes/Domain_4_Database_Design_Relational_Modeling_and_DBMS.md",
+    "MsMoney2000/notes/Domain_3_Data_Analytics_and_Spreadsheet_Modeling.md",
+    "MsMoney2000/notes/Domain_2_Office_Productivity_Suites_and_Business_Apps.md",
+    "MsMoney2000/notes/Domain_2_Office_Productivity_Suites_and_Business_Apps (1).md",
+    "MsMoney2000/notes/Master_Vault_Index.md",
+    "Domain 1 - ICT Infrastructure & Hardware/Software.md",
+    "MrOperator3612/notes/Domain 4 - System Hardening & Access Control.md",
+    "MsMoney2000/notes/Domain_6_Internet_Networking_Social_Strategy_and_Digital_Eth.md",
+    "MsMoney2000/notes/Master_Reference_CheatSheet.md",
+    "MrOperator3612/notes/note 2.md",
     "MrOperator3612/notes/Domain 3 - Vulnerability Assessment & Security Reporting.md",
     "MrOperator3612/notes/Domain 2 - Reconnaissance & Active Scanning.md",
+    "MrOperator3612/notes/Domain 1 - SOC Ops & Threat Intelligence.md",
+    "MrOperator3612/notes/Command Reference Cheat-Sheet.md",
+    "MrOperator3612/notes/5 Core Domain Hubs.md",
+    "MrOperator3612/notes/note 7.md",
+    "MrOperator3612/notes/note 13.md",
+    "INFO 3612 Master Index.md",
     "MrOperator3612/notes/note 17.md",
-    "MrOperator3612/notes/note 25.md",
-    "MrOperator3612/notes/note 21.md",
-    "MrOperator3612/notes/note 16.md",
-    "soc.md",
-    "MrOperator3612/lectures/Lab#3Reconnaissance  Scanning with Kali Linux.pdf",
-    "MrOperator3612/lectures/week 10 incident_response_digital_forensics_lectureV1.pdf",
-    "MrOperator3612/notes/note 14.md",
-    "MrOperator3612/notes/note 11.md",
-    "MrOperator3612/lectures/Lab#2_INFO3612_Wazuh_and_SIEM_Tutorial.pdf",
-    "MrOperator3612/lectures/week 7 System Hardening Defensive Techniques.pdf",
-    "MrOperator3612/lectures/week 8 Cloud Security Fundamentals.pdf",
-    "Week 1 - Security Operations Foundations.md",
-    "Attack Surface Reduction.md",
-    "MrOperator3612/notes/note 15.md",
-    "Welcome.md",
-    "info3612/notes/Security Operations Foundations.md",
     "info3612/notes/Untitled.canvas"
   ]
 }
